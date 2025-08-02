@@ -1,0 +1,24 @@
+<!-- templates/vote.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cast Vote</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Cast Your Vote</h2>
+    <form method="POST">
+        <label for="voter_id">Voter ID:</label><br>
+        <input type="text" name="voter_id" required><br><br>
+        
+        <label for="candidate">Select Candidate:</label><br>
+        <select name="candidate" required>
+            <option value="Alice">Alice</option>
+            <option value="Bob">Bob</option>
+            <option value="Charlie">Charlie</option>
+        </select><br><br>
+        
+        <button type="submit">Submit Vote</button>
+    </form>
+</body>
+</html>

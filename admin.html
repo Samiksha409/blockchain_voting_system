@@ -1,0 +1,20 @@
+<!-- templates/admin.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Block Mined</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Block Successfully Mined!</h2>
+    <p>Block Index: {{ block.index }}</p>
+    <p>Timestamp: {{ block.timestamp }}</p>
+    <p>Votes in Block:</p>
+    <ul>
+        {% for vote in block.votes %}
+            <li>{{ vote.voter_id }} voted for {{ vote.candidate }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Go to Home</a>
+</body>
+</html>

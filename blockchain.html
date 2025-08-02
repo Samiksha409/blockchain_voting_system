@@ -1,0 +1,27 @@
+<!-- templates/blockchain.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Blockchain</h2>
+    {% for block in chain %}
+        <div class="block">
+            <p><strong>Block Index:</strong> {{ block.index }}</p>
+            <p><strong>Timestamp:</strong> {{ block.timestamp }}</p>
+            <p><strong>Votes:</strong></p>
+            <ul>
+                {% for vote in block.votes %}
+                    <li>{{ vote.voter_id }} voted for {{ vote.candidate }}</li>
+                {% endfor %}
+            </ul>
+            <p><strong>Proof:</strong> {{ block.proof }}</p>
+            <p><strong>Previous Hash:</strong> {{ block.previous_hash }}</p>
+            <hr>
+        </div>
+    {% endfor %}
+    <a href="/">Back to Home</a>
+</body>
+</html>
